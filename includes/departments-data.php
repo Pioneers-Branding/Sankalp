@@ -609,6 +609,56 @@ $departments = [
             ['q' => 'Why is Sankalp Hospital considered the best speech therapy centre in Ambikapur?', 'a' => 'Sankalp Hospital combines certified speech-language pathologists with on-site pediatricians, neonatologists, and psychiatrists under one roof. Unlike standalone clinics, our multidisciplinary setup ensures medical root causes (such as hearing impairment, tongue-tie, nutritional deficiencies, or neurological delays) are evaluated and treated concurrently.'],
             ['q' => 'Do you provide speech therapy for adults?', 'a' => 'Yes. We treat adults who suffer from speech, language, or swallowing disorders (aphasia, dysarthria, dysphagia) resulting from stroke, head trauma, Parkinson’s disease, or vocal cord issues, as well as persistent adult stammering.']
         ]
+    ],
+    'home-collection' => [
+        'title' => 'Home Sample Collection (Blood & Urine Tests)',
+        'meta_title' => 'Home Sample Collection in Ambikapur | Blood & Urine Lab Tests - Sankalp Hospital',
+        'meta_desc' => 'Book doorstep blood and urine test sample collection in Ambikapur with Sankalp Hospital. Certified phlebotomists, sterile vacutainers, NABL-grade testing, and same-day reports on WhatsApp.',
+        'tagline' => 'Safe, hygienic, and precise pathology blood and urine sample collection at your doorstep in Ambikapur.',
+        'icon' => 'fas fa-vial',
+        'theme_color' => 'var(--primary)',
+        'gradient' => 'clinical',
+        'overview' => 'Sankalp Hospital’s dedicated Home Sample Collection Service brings comprehensive diagnostic laboratory testing directly to your home. Designed especially for senior citizens, bedridden individuals, post-surgical patients, pregnant women, and busy professionals across Ambikapur and Surguja, our certified phlebotomists collect blood and urine samples following strict sterile infection-control protocols. Samples are transported in temperature-monitored cold-chain carriers to our fully automated in-house diagnostic laboratory, ensuring 100% accurate, NABL-quality results delivered straight to your WhatsApp and email within hours.',
+        'features' => [
+            ['icon' => 'fas fa-house-user', 'title' => 'Doorstep Sample Collection', 'desc' => 'Certified, gentle phlebotomists arrive at your scheduled morning or evening time slot with sterile single-use kits.'],
+            ['icon' => 'fas fa-temperature-low', 'title' => 'Cold-Chain Transport', 'desc' => 'Vacuum-sealed barcoded vacutainers transported in temperature-regulated containers to preserve sample integrity.'],
+            ['icon' => 'fas fa-file-medical-alt', 'title' => 'Digital Reports on WhatsApp', 'desc' => 'Get accurate, verified laboratory reports sent directly as PDF on WhatsApp and email, with free physician review.']
+        ],
+        'services' => [
+            ['title' => 'Complete Blood Count (CBC) & ESR', 'desc' => 'Full automated 5-part hemogram testing hemoglobin, platelets, WBC count, and infection markers with same-day reports.'],
+            ['title' => 'Diabetes & HbA1c Monitoring', 'desc' => 'Fasting blood sugar (FBS), postprandial sugar (PPBS), and 3-month average HbA1c testing for strict glycemic management.'],
+            ['title' => 'Thyroid & Hormone Profiles', 'desc' => 'High-precision chemiluminescence testing for T3, T4, TSH, fertility hormones, and reproductive profiles.'],
+            ['title' => 'Liver & Kidney Function (LFT & KFT)', 'desc' => 'Complete metabolic evaluation including SGOT, SGPT, bilirubin, serum creatinine, urea, and electrolyte screening.'],
+            ['title' => 'Lipid & Cardiac Risk Profile', 'desc' => 'Total cholesterol, triglycerides, HDL, LDL, and VLDL testing to evaluate cardiovascular and arterial health.'],
+            ['title' => 'Urine Routine & Culture Testing', 'desc' => 'Sterile urine container collection for microscopic infection analysis, urinary tract infection (UTI) diagnosis, and protein leakage.'],
+            ['title' => 'Vitamin D & B12 Screening', 'desc' => 'Advanced chemiluminescent immunoassay for bone strength, nerve vitality, and chronic fatigue investigation.'],
+            ['title' => 'Full Body Health Checkup Packages', 'desc' => 'Affordable, comprehensive 60+ parameter health packages combining blood, urine, metabolic, and cardiac profiles with home visit.']
+        ],
+        'procedures' => [
+            '1. Quick Booking via Phone Call or WhatsApp (+91 9584 889068)',
+            '2. Phlebotomist Arrival in Sterile PPE with Disposable Single-Use Equipment',
+            '3. Painless, Gentle Blood Draw & Barcoded Vacuum-Sealed Tube Labeling',
+            '4. Sterile Leak-Proof Container for Urine Sample Collection',
+            '5. Cold-Chain Sample Transportation to Sankalp Automated Pathology Lab',
+            '6. Automated Testing on US-FDA Approved Multi-Channel Clinical Analyzers',
+            '7. Report Verification by Senior Pathologists and Medical Biochemists',
+            '8. Instant PDF Report Delivery on WhatsApp and Email with Doctor Consultation'
+        ],
+        'why_choose_us' => [
+            'Backed by Sankalp Hospital’s fully licensed, hospital-grade automated pathology laboratory.',
+            'Zero travel, zero waiting rooms — ideal for elderly parents, pregnant mothers, and recovering patients.',
+            'Strict adherence to sterile collection protocols: 100% single-use disposable needles and vacuum tubes.',
+            'Fast digital report turnaround time (most routine test reports delivered within 4 to 6 hours).',
+            'Free doctor tele-review: our internal medicine physicians review abnormal test results and advise appropriate next steps.'
+        ],
+        'faqs' => [
+            ['q' => 'How can I book a home blood or urine test in Ambikapur?', 'a' => 'Booking is simple: call us directly or send a WhatsApp message to +91 9584 889068 with your address, required tests, and preferred date and morning time slot. Our coordinator will confirm your visit immediately.'],
+            ['q' => 'What are the fasting rules for home blood tests?', 'a' => 'Tests like Fasting Blood Sugar (FBS), Lipid Profile, and Liver Function Tests typically require 10 to 12 hours of overnight fasting (you can drink plain water). Tests like CBC, Thyroid (TSH), HbA1c, and Dengue/Malaria can be done at any time without fasting.'],
+            ['q' => 'How are urine samples collected at home?', 'a' => 'Our phlebotomist provides a sterile, sealed urine container. For Routine and Culture tests, a clean-catch midstream urine sample collected first thing in the morning is ideal. The sealed container is immediately placed in an ice carrier.'],
+            ['q' => 'How soon will I receive my test reports?', 'a' => 'Routine blood tests (CBC, Blood Sugar, LFT, KFT, Urine Routine) are reported within 4 to 6 hours of sample collection. Specialized tests like Vitamin D, B12, and Urine Culture take 24 to 48 hours. Reports are delivered as password-protected PDFs on your WhatsApp and email.'],
+            ['q' => 'Are home collection charges extra?', 'a' => 'Sankalp Hospital offers complimentary or minimal home collection charges within Ambikapur city limits. For comprehensive Full Body Packages, doorstep collection is completely FREE.'],
+            ['q' => 'Do you serve locations outside Ambikapur city?', 'a' => 'Yes, our home collection teams cover Ambikapur city and surrounding areas across Surguja and Surajpur on scheduled routes. Please call +91 9584 889068 to check home visit availability for your specific locality.']
+        ]
     ]
 ];
 
@@ -620,6 +670,7 @@ $catMap = [
     'anesthesia'    => 'clinical',
     'psychiatry'    => 'clinical',
     'dialysis'      => 'clinical',
+    'home-collection'=> 'clinical',
     'surgery'       => 'surgical',
     'orthopedics'   => 'surgical',
     'oncology'      => 'surgical',

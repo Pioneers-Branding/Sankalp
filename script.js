@@ -730,3 +730,76 @@ window.setTimeout(function () {
     }
   } catch (e) {}
 }, 1800);
+
+/* ==========================================
+   Miracle Mind 5-Second Popup Controller
+   ========================================== */
+(function () {
+  function initMiraclePopup() {
+    var popup = document.getElementById("miracleMindPopup");
+    if (!popup) {
+      var div = document.createElement("div");
+      div.id = "miracleMindPopup";
+      div.className = "miracle-popup-backdrop";
+      div.setAttribute("role", "dialog");
+      div.setAttribute("aria-modal", "true");
+      div.innerHTML =
+        '<div class="miracle-popup-dialog">' +
+        '  <button type="button" class="miracle-popup-close" id="miraclePopupClose" aria-label="Close dialog">&times;</button>' +
+        '  <a href="/speech-therapy-in-ambikapur" class="miracle-popup-img-wrap" title="Miracle Mind Special School">' +
+        '    <img src="/images/miracle-mind-popup.jpg" alt="Miracle Mind Special School" class="miracle-popup-img" width="1080" height="864">' +
+        '  </a>' +
+        '  <div class="miracle-popup-footer">' +
+        '    <a href="tel:+919584889068" class="miracle-popup-btn btn-call"><i class="fas fa-phone-alt"></i> Call: +91 9584 889068</a>' +
+        '    <a href="https://wa.me/919584889068?text=Hello%20Sankalp%20Hospital%2C%20I%20want%20to%20know%20more%20about%20Miracle%20Mind%20Special%20School%20Admissions" target="_blank" rel="noopener" class="miracle-popup-btn btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>' +
+        '    <a href="/speech-therapy-in-ambikapur" class="miracle-popup-btn btn-more"><i class="fas fa-arrow-right"></i> Details</a>' +
+        '  </div>' +
+        '</div>';
+      document.body.appendChild(div);
+      popup = div;
+    }
+
+    function closePopup() {
+      if (popup) {
+        popup.classList.remove("show");
+        setTimeout(function () {
+          popup.style.display = "none";
+        }, 300);
+      }
+    }
+
+    var closeBtn = document.getElementById("miraclePopupClose");
+    if (closeBtn) {
+      closeBtn.onclick = function (e) {
+        e.preventDefault();
+        closePopup();
+      };
+    }
+
+    popup.onclick = function (e) {
+      if (e.target === popup) {
+        closePopup();
+      }
+    };
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && popup.classList.contains("show")) {
+        closePopup();
+      }
+    });
+
+    // Display popup after 5 seconds
+    setTimeout(function () {
+      popup.style.display = "flex";
+      setTimeout(function () {
+        popup.classList.add("show");
+      }, 20);
+    }, 5000);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initMiraclePopup);
+  } else {
+    initMiraclePopup();
+  }
+})();

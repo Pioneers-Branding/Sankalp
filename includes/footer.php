@@ -45,6 +45,7 @@
               <li><a href="/ophthalmology-hospital-in-ambikapur">Ophthalmology</a></li>
               <li><a href="/pediatric-hospital-in-ambikapur">Pediatrics &amp; NICU</a></li>
               <li><a href="/speech-therapy-in-ambikapur">Speech &amp; Autism Therapy</a></li>
+              <li><a href="/home-sample-collection-in-ambikapur">Home Blood &amp; Urine Collection</a></li>
               <li><a href="/ent-hospital-in-ambikapur">ENT</a></li>
               <li><a href="/emergency-hospital-in-ambikapur">Emergency &amp; Trauma</a></li>
             </ul>
@@ -76,6 +77,8 @@
     </div>
   </footer>
 </div> <!-- .page-wrapper -->
+
+  <?php include (is_file(__DIR__ . '/popup-banner.php') ? __DIR__ : dirname(__DIR__) . '/includes') . '/popup-banner.php'; ?>
 
   <!-- SCROLL TOP -->
   <a href="#home" class="scrollTop" aria-label="Scroll to top">

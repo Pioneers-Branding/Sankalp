@@ -19,6 +19,7 @@ $deptVideoCats = [
     'emergency'    => ['emergency'],
     'neurosurgery' => ['neurosurgery'],
     'oncology'     => ['cancer'],
+    'home-collection'=> ['medicine', 'urology'],
 ];
 $deptVids = isset($deptVideoCats[$deptKey]) ? sankalp_videos_by_cat($deptVideoCats[$deptKey], 3, true) : [];
 
@@ -52,6 +53,11 @@ $doctorsList=[
         ['name'=>'Dr. Ankit Gupta','degrees'=>'MBBS, DCH - Pediatrician','bio'=>'Senior Consultant Pediatrician directing child developmental assessments, milestone evaluations, and pediatric care.','img'=>'ankit-gupta.jpg'],
         ['name'=>'Dr. Megha Goyal','degrees'=>'MBBS, MD - Pediatrics','bio'=>'Consultant Neonatologist specializing in early infant developmental follow-ups, neuro-development, and child wellness.','img'=>'megha-goyal.jpg'],
         ['name'=>'Dr. Ankit Sharma','degrees'=>'MBBS, MD - Psychiatry','bio'=>'Consultant Psychiatrist offering behavioral guidance, ADHD evaluations, and cognitive therapy for children and adolescents.','img'=>'ankit-sharma.jpg']
+    ],
+    'home-collection'=>[
+        ['name'=>'Clinical Pathology & Diagnostics Team','degrees'=>'Senior Pathologists, Biochemists & Phlebotomists','bio'=>'Hospital-grade laboratory team conducting automated clinical chemistry, hematology, and sterile home sample collection.','img'=>'dp'],
+        ['name'=>'Dr. Shailesh Gupta','degrees'=>'MBBS, MD (Medicine)','bio'=>'Senior Physician & Heart Specialist directing metabolic profiles, diabetic management, and diagnostic reviews.','img'=>'shailesh-gupta.jpg'],
+        ['name'=>'Dr. Chetan Chaturvedi','degrees'=>'MBBS, DNB (Cardiology)','bio'=>'Consultant Cardiologist guiding lipid profiles, cardiac risk biomarkers, and preventive heart screenings.','img'=>'chetan-chaturvedi.png']
     ],
     'psychiatry'  =>[
         ['name'=>'Dr. Ankit Sharma','degrees'=>'MBBS, MD - Psychiatry','bio'=>'Consultant Psychiatrist providing professional counseling and therapy for stress, anxiety, and depression.','img'=>'ankit-sharma.jpg']
@@ -88,6 +94,7 @@ $deptImages = [
     'surgery'       => 'assets/img/infrastructure/GYNAE-OT.jpg',
     'pediatrics'    => 'images/pediatric.png',
     'speech-therapy'=> 'images/pediatric.png',
+    'home-collection'=> 'assets/img/infrastructure/PATHOLOGY-LAB.jpg',
     'orthopedics'   => 'images/orthopedics.png',
     'urology'       => 'images/urology.png',
     'psychiatry'    => 'images/psychiatry.png',
@@ -125,6 +132,7 @@ $deptCanonicalSlug = [
   'ent'=>'ent-hospital-in-ambikapur','neurosurgery'=>'neurosurgery-hospital-in-ambikapur',
   'psychiatry'=>'psychiatry',
   'speech-therapy'=>'speech-therapy-in-ambikapur',
+  'home-collection'=>'home-sample-collection-in-ambikapur',
 ];
 $pageCanonical = $overrideCanonical ?? ('https://www.sankalphospital.com/' . ($deptCanonicalSlug[$deptKey] ?? $deptKey));
 include __DIR__.'/includes/header.php';
@@ -1052,6 +1060,7 @@ $deptBlogMatch = [
   'oncology'     => ['cat'=>['oncolog','cancer'], 'slug'=>['cancer']],
   'ophthalmology'=> ['cat'=>['ophthal','eye'], 'slug'=>['cataract']],
   'surgery'      => ['cat'=>[], 'slug'=>['laparoscop','acidity','khatti','moringa','hernia','gas-se','peshab']],
+  'home-collection'=> ['cat'=>['diabetes','general','heart','kidney','general medicine'], 'slug'=>['diabetes','blood','sugar','pressure','thyroid','test','kidney','food','diet']],
 ];
 $m = $deptBlogMatch[$deptKey] ?? ['cat'=>[], 'slug'=>[]];
 $relatedArticles = [];
