@@ -65,7 +65,7 @@ $doctorsList=[
     ],
     'neurosurgery'=>[
         ['name'=>'Dr. Chandra Mukesh Dhawde','degrees'=>'MBBS, MS - Neurosurgery','bio'=>'Leading Neurosurgeon specializing in complex brain and spine surgery, neuro-trauma, and nerve care.','img'=>'chandra-dhawde.jpg'],
-        ['name'=>'Dr. Sukruti Chauhan','degrees'=>'MBBS, MS - Neurosurgery','bio'=>'Consultant Neurosurgeon highly skilled in treating complex brain and spinal disorders.','img'=>'sukirti-chauhan.jpg'],
+        ['name'=>'Dr. Sukirti Chauhan','degrees'=>'MBBS, MS - Neurosurgery','bio'=>'Consultant Neurosurgeon highly skilled in treating complex brain and spinal disorders.','img'=>'sukirti-chauhan.jpg'],
         ['name'=>'On-Call Neurosurgery Team','degrees'=>'MCh - Neurosurgery','bio'=>'Expert neurosurgeons available for advanced brain and spine surgeries with precision-guided techniques.','img'=>'dp']
     ],
     'emergency'   =>[

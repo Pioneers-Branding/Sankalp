@@ -50,7 +50,13 @@ src="https://www.facebook.com/tr?id=1562886295079580&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 
-  
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1944461281103212"
+     crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9257241691424558"
+     crossorigin="anonymous"></script>
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3814127028365088"
+     crossorigin="anonymous"></script>
 </head>
 <body data-bs-spy="scroll" data-bs-target="#scroll-spy" data-bs-offset="90">
 <div class="page-wrapper">

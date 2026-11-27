@@ -131,7 +131,7 @@ $doctorRegistry = [
         'filters' => ['neurosurgery', 'surgery'],
     ],
     'dr-sukirti-chauhan' => [
-        'name' => 'Dr. Sukruti Chauhan',
+        'name' => 'Dr. Sukirti Chauhan',
         'specialty' => 'Neurosurgery',
         'degrees' => 'MBBS, MS (Neurosurgery) | Consultant Neurosurgeon',
         'experience' => '10+ Years',

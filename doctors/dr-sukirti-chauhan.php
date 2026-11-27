@@ -4,8 +4,8 @@
 <?php include_once __DIR__ . '/../includes/analytics.php'; ?>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dr. Sukruti Chauhan | Best Neurosurgery Specialist in Ambikapur | Sankalp Hospital</title>
-  <meta name="description" content="Consult Dr. Sukruti Chauhan, MBBS, MS (Neurosurgery) | Consultant Neurosurgeon at Sankalp Hospital in Ambikapur. Dr. Sukruti Chauhan is a highly skilled Neurosurgeon at Sankalp Hospital, renowned for her expertise in treating complex brain and spinal disorders. She is dedicated to providing minimally invasive neurosurgical care and comprehensive neurological rehabilitation.">
+  <title>Dr. Sukirti Chauhan | Best Neurosurgery Specialist in Ambikapur | Sankalp Hospital</title>
+  <meta name="description" content="Consult Dr. Sukirti Chauhan, MBBS, MS (Neurosurgery) | Consultant Neurosurgeon at Sankalp Hospital in Ambikapur. Dr. Sukirti Chauhan is a highly skilled Neurosurgeon at Sankalp Hospital, renowned for her expertise in treating complex brain and spinal disorders. She is dedicated to providing minimally invasive neurosurgical care and comprehensive neurological rehabilitation.">
 
   <!-- CSS CDNs -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -166,7 +166,7 @@
         <span class="sep"><i class="fas fa-chevron-right"></i></span>
         <a href="/doctors.php">Our Experts</a>
         <span class="sep"><i class="fas fa-chevron-right"></i></span>
-        <span class="current">Dr. Sukruti Chauhan</span>
+        <span class="current">Dr. Sukirti Chauhan</span>
       </div>
     </div>
 
@@ -175,7 +175,7 @@
       <div class="col-lg-4 col-md-5">
         <div class="dp-photo-wrapper">
           <div class="dp-photo-card">
-            <img src="/images/sukirti-chauhan.jpg" alt="Dr. Sukruti Chauhan" onerror="this.src='/images/doc1.png'">
+            <img src="/images/sukirti-chauhan.jpg" alt="Dr. Sukirti Chauhan" onerror="this.src='/images/doc1.png'">
             <span class="dp-photo-badge"><i class="fas fa-award"></i> 10+ Years Exp</span>
           </div>
         </div>
@@ -187,9 +187,9 @@
           <span class="dp-specialty-tag">
             <i class="fas fa-stethoscope"></i> Neurosurgery
           </span>
-          <h1 class="dp-hero-name">Dr. Sukruti Chauhan</h1>
+          <h1 class="dp-hero-name">Dr. Sukirti Chauhan</h1>
           <p class="dp-hero-degrees">MBBS, MS (Neurosurgery) | Consultant Neurosurgeon</p>
-          <p class="dp-hero-bio">Dr. Sukruti Chauhan is a highly skilled Neurosurgeon at Sankalp Hospital, renowned for her expertise in treating complex brain and spinal disorders. She is dedicated to providing minimally invasive neurosurgical care and comprehensive neurological rehabilitation.</p>
+          <p class="dp-hero-bio">Dr. Sukirti Chauhan is a highly skilled Neurosurgeon at Sankalp Hospital, renowned for her expertise in treating complex brain and spinal disorders. She is dedicated to providing minimally invasive neurosurgical care and comprehensive neurological rehabilitation.</p>
 
           <div class="dp-stats-row">
             <div class="dp-stat-chip">
@@ -230,8 +230,8 @@
         <div class="dp-profile-card">
           <!-- Professional Profile -->
           <span class="dp-section-label"><i class="fas fa-circle"></i> Professional Profile</span>
-          <h2 class="dp-section-title">About Dr. Sukruti Chauhan</h2>
-          <p class="dp-profile-text">Dr. Sukruti Chauhan brings years of specialized experience in neurosurgery, focusing on brain tumors, spinal trauma, and degenerative spine conditions. She is passionate about utilizing advanced neuro-navigation techniques to ensure precision and quicker recovery times for her patients. Dr. Chauhan is deeply committed to compassionate patient care and works closely with multidisciplinary teams to deliver holistic treatment.</p>
+          <h2 class="dp-section-title">About Dr. Sukirti Chauhan</h2>
+          <p class="dp-profile-text">Dr. Sukirti Chauhan brings years of specialized experience in neurosurgery, focusing on brain tumors, spinal trauma, and degenerative spine conditions. She is passionate about utilizing advanced neuro-navigation techniques to ensure precision and quicker recovery times for her patients. Dr. Chauhan is deeply committed to compassionate patient care and works closely with multidisciplinary teams to deliver holistic treatment.</p>
 
           <div class="dp-divider"></div>
 
@@ -269,10 +269,10 @@
           <!-- Booking Form -->
           <div class="dp-book-card">
             <h3><i class="far fa-calendar-check me-2"></i> Request a Callback</h3>
-            <p class="dp-book-sub">Schedule a consultation with Dr. Sukruti Chauhan. Our coordinator will reach out to confirm.</p>
+            <p class="dp-book-sub">Schedule a consultation with Dr. Sukirti Chauhan. Our coordinator will reach out to confirm.</p>
             <form id="detailed-booking-form" class="appointment-form">
               <input type="hidden" id="book-dept" value="neurosurgery">
-              <input type="hidden" id="book-doc" value="Dr. Sukruti Chauhan">
+              <input type="hidden" id="book-doc" value="Dr. Sukirti Chauhan">
               <div class="mb-3">
                 <label for="book-name" class="form-label">Patient Name</label>
                 <div class="input-group">
